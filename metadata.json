@@ -1,0 +1,10 @@
+{
+  "name": "TeamMate",
+  "description": "An advanced AI dashboard for multi-platform ad strategies (Meta, TikTok, Google, etc.), product analysis, and creative optimization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
